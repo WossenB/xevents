@@ -1,0 +1,23 @@
+
+> xevents_app@0.1.0 dev
+> next dev
+
+ ⚠ Port 3000 is in use, trying 3001 instead.
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3001
+
+ ✓ Starting...
+ ✓ Ready in 8.4s
+ ○ Compiling / ...
+ ✓ Compiled / in 9.9s (669 modules)
+ HEAD / 200 in 10591ms
+ ✓ Compiled in 1028ms (322 modules)
+ GET / 200 in 76ms
+ ○ Compiling /admin ...
+ ✓ Compiled /admin in 2.2s (659 modules)
+ GET /admin 200 in 2498ms
+ ✓ Compiled /admin/check-in in 371ms (679 modules)
+ GET /admin/check-in 200 in 457ms
+ GET / 200 in 61ms
+ GET /admin 200 in 61ms
+ GET /admin/check-in 200 in 35ms
